@@ -1,10 +1,10 @@
 {
-    "version": "1.0.5",
-    "description": "Windows cleaner, disk analyzer and RAM optimizer with auto-updates (Arabic/English).",
+    "version": "1.0.6",
+    "description": "Windows cleaner, disk analyzer and RAM optimizer, CPU and GPU tools with auto-updates (Arabic/English).",
     "homepage": "https://kloody60.github.io/K-Clean/",
     "license": "Freeware",
-    "url": "https://github.com/kloody60/K-Clean/releases/download/v1.0.5/K-Clean-Setup.exe",
-    "hash": "0368a5ad5b75971a529c6ce670e9a4c42d68aef5d98b0edf434d22631746bf2a",
+    "url": "https://github.com/kloody60/K-Clean/releases/download/v1.0.6/K-Clean-Setup.exe",
+    "hash": "f7bbfa81b45ef3a2b34cc2931897562f341a45db19a0226f3c9a71fa37477f52",
     "installer": {
         "file": "K-Clean-Setup.exe",
         "args": [
