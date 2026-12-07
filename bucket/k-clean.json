@@ -12,7 +12,7 @@
         ]
     },
     "uninstaller": {
-        "script": "& \"${env:ProgramFiles(x86)}\K-Clean\Uninstall.exe\" /uninstall /S"
+        "script": "& \"${env:ProgramFiles(x86)}\\K-Clean\\Uninstall.exe\" /uninstall /S"
     },
     "checkver": {
         "github": "https://github.com/kloody60/K-Clean"
